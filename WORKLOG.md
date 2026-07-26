@@ -69,3 +69,17 @@
   license gate. The ordinary private-material scan passes; strict release
   remains intentionally blocked until the human owner chooses MIT or
   Apache-2.0.
+
+## 2026-07-25 — public source release accepted
+
+- The human owner explicitly approved Apache-2.0 and public release to
+  `AGI-On-The-Way/localroute-bench`; final Devpost submission and public video
+  remained unapproved.
+- Added the exact Apache-2.0 text and passed the strict publication audit across
+  22 whitelisted files with zero findings.
+- Published `https://github.com/AGI-On-The-Way/localroute-bench`.
+- Compared all 22 remote blob hashes with the isolated release tree; every file
+  matched.
+- GitHub recognized the repository as public with Apache-2.0, and anonymous
+  probes from the local and Tokyo networks reached the repository, README, and
+  license.
