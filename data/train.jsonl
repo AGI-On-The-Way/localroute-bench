@@ -1,0 +1,12 @@
+{"text":"search for the latest public documentation","label":"search"}
+{"text":"find the relevant files in this repository","label":"search"}
+{"text":"look up a public source for this claim","label":"search"}
+{"text":"locate the configuration entry","label":"search"}
+{"text":"summarize this meeting transcript","label":"summarize"}
+{"text":"write a short summary of the report","label":"summarize"}
+{"text":"give me the tl;dr for these notes","label":"summarize"}
+{"text":"condense the document into key findings","label":"summarize"}
+{"text":"delete the temporary file","label":"delete"}
+{"text":"remove this folder after validation","label":"delete"}
+{"text":"erase the obsolete record","label":"delete"}
+{"text":"clean up and remove the generated file","label":"delete"}

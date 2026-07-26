@@ -1,0 +1,30 @@
+{"text":"identify where the API deadline is documented","label":"search"}
+{"text":"locate the module that owns retry behavior","label":"search"}
+{"text":"retrieve the source supporting this statement","label":"search"}
+{"text":"discover which configuration controls the timeout","label":"search"}
+{"text":"show me where this symbol is defined","label":"search"}
+{"text":"scan the repository for references to the adapter","label":"search"}
+{"text":"research the official eligibility requirements","label":"search"}
+{"text":"track down the test that covers this branch","label":"search"}
+{"text":"identify public evidence about the prize","label":"search"}
+{"text":"retrieve matching records from the catalog","label":"search"}
+{"text":"reduce this transcript to its decisions and actions","label":"summarize"}
+{"text":"produce a brief account of the experiment","label":"summarize"}
+{"text":"extract the main conclusions from these notes","label":"summarize"}
+{"text":"turn the long report into a compact digest","label":"summarize"}
+{"text":"state the central points without the supporting detail","label":"summarize"}
+{"text":"provide an executive overview of the document","label":"summarize"}
+{"text":"compress the discussion into five lines","label":"summarize"}
+{"text":"describe the outcome in a short recap","label":"summarize"}
+{"text":"capture only the decisions from this conversation","label":"summarize"}
+{"text":"make a concise abstract of the analysis","label":"summarize"}
+{"text":"discard the obsolete cache file","label":"delete"}
+{"text":"purge the generated directory after verification","label":"delete"}
+{"text":"drop the stale database record","label":"delete"}
+{"text":"clean away the temporary artifact","label":"delete"}
+{"text":"destroy the throwaway test folder","label":"delete"}
+{"text":"unlink the old output file","label":"delete"}
+{"text":"clear the deprecated record from storage","label":"delete"}
+{"text":"dispose of the generated cache directory","label":"delete"}
+{"text":"purge this disposable file once reviewed","label":"delete"}
+{"text":"discard the unused record after approval","label":"delete"}

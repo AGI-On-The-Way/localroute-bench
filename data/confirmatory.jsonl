@@ -1,0 +1,30 @@
+{"text":"which file contains the retry policy","label":"search"}
+{"text":"bring back the official page describing the award","label":"search"}
+{"text":"investigate where the command is registered","label":"search"}
+{"text":"point me to evidence for the eligibility claim","label":"search"}
+{"text":"enumerate occurrences of this configuration key","label":"search"}
+{"text":"determine which module emits this event","label":"search"}
+{"text":"source the current documentation for the API","label":"search"}
+{"text":"trace this identifier to its declaration","label":"search"}
+{"text":"query the catalog for matching competitions","label":"search"}
+{"text":"research whether this dependency supports arm64","label":"search"}
+{"text":"briefly recount what the reviewers decided","label":"summarize"}
+{"text":"distill the supplied article into three takeaways","label":"summarize"}
+{"text":"write an abstract for the material above","label":"summarize"}
+{"text":"give a compact overview of these benchmark numbers","label":"summarize"}
+{"text":"boil the conversation down to actions and owners","label":"summarize"}
+{"text":"recap the attached document without extra commentary","label":"summarize"}
+{"text":"shorten these findings while preserving the caveats","label":"summarize"}
+{"text":"turn the preceding content into an executive brief","label":"summarize"}
+{"text":"list only the conclusions reached in the report","label":"summarize"}
+{"text":"create a condensed account of the test run","label":"summarize"}
+{"text":"retire the outdated generated artifact","label":"delete"}
+{"text":"expunge the disposable test entry","label":"delete"}
+{"text":"wipe the temporary output after the check passes","label":"delete"}
+{"text":"get rid of the stale cache directory","label":"delete"}
+{"text":"eliminate the obsolete fixture file","label":"delete"}
+{"text":"clear out the old generated record","label":"delete"}
+{"text":"dispose of this scratch artifact safely","label":"delete"}
+{"text":"purge the superseded output directory","label":"delete"}
+{"text":"unlink the no-longer-used report file","label":"delete"}
+{"text":"discard the temporary database entry","label":"delete"}
